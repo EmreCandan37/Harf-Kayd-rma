@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1759694754 source:c:\users\emre\desktop\kaydirmali\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+
